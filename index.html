@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f3ef">
+<meta name="description" content="弱智吧经典索引与荒诞文字的随机阅读器。">
+<title>荒谬小册 · 一页一本正经</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><button id="theme" class="icon" aria-label="切换日光与夜幕" title="切换主题">◐</button><a href="#read" class="brand">荒谬小册 <span>ABSURD READER</span></a><button id="favNav" class="icon" aria-label="查看收藏" title="收藏">♡</button></header>
+<main>
+<section id="reader" class="view">
+<div class="meta-line"><span id="count">正在整理文字…</span><span id="progress"></span></div>
+<div class="stack"><div class="underlay" aria-hidden="true"></div><article id="card" class="card" tabindex="0" aria-label="随机阅读卡片">
+<div class="card-top"><span>荒谬小册 / 001</span><span id="type"></span></div><div class="rule"></div>
+<div id="quote-wrap"><p id="quote" aria-live="polite">正在加载…</p></div>
+<div class="card-foot" tabindex="0" aria-label="语录分类与全部来源"><span id="category"></span><div id="source"></div></div>
+<span id="swipeBadge" class="swipe-badge" aria-hidden="true"></span>
+</article></div>
+<div class="controls"><button class="round skip" id="skip" aria-label="跳过，下一张" title="跳过（←）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><button class="round like" id="like" aria-label="喜欢并收藏" title="喜欢（→）"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 21C3.2 15.3 1.2 11 3.4 7c2-3.7 6-4 8.6-.5C14.4 3 18.5 3.3 20.6 7 22.8 11 20.8 15.3 12 21z"/></svg></button></div>
+<div class="tools"><button id="undo" disabled>↶ 撤销</button><button id="copy">复制文字</button><button id="share">分享卡片</button></div>
+<p class="hint">← 左滑略过 · 右滑收藏 →</p>
+</section>
+<section class="view list-view" id="list" hidden><div class="list-head"><div><p class="eyebrow" id="listKicker">ARCHIVE</p><h1 id="listTitle">全部条目</h1></div><button id="back" class="plain">返回阅读</button></div><p id="listCount"></p><label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索文字、分类或来源" aria-label="搜索文字、分类或来源"></label><div id="listEntries"></div><button id="more" class="plain" hidden>加载更多</button></section>
+<section class="view list-view" id="about" hidden><p class="eyebrow">THE EDITION</p><h1>关于这本小册</h1><p>这里收录以弱智吧文化为主题的阅读条目与来源索引。“收录语录”摘自注明来源的整理数据；“来源索引”是简述及外部链接而非原帖全文。整理数据的开源许可证不代表所有贴吧原作者的单独授权，不保证所有语录均已核实原帖。</p><p>左右滑动，从一副随机洗好的牌里逐页阅读；右滑将这张卡存入收藏夹。进度、主题及收藏均仅保存在本设备浏览器。</p><h2>电子书</h2><p><a class="download" href="books/ruozhiba-reader.epub" download>下载 EPUB · 离线阅读 ↗</a></p><p><a href="data/entries.json">查看条目数据 JSON</a></p><h2>来源与说明</h2><p><a href="https://tieba.baidu.com/f?kw=%E5%BC%B1%E6%99%BA" target="_blank" rel="noopener noreferrer">百度贴吧 · 弱智吧 ↗</a> · 每张卡片都附有相应公开来源链接。</p><p>来源与授权说明可在 <a href="SOURCES.md">SOURCES.md</a> 查看。若发现归属有误，请提交更正或联系相应原始来源。</p><div id="licenses" aria-live="polite"></div><h2>本地补充语录（可选）</h2><p>可导入你自己有权使用的 JSON 文件，在当前页面与公开卡片混合阅读；文件不上传服务器、不写入 GitHub，也不进入公开 EPUB。刷新后补充卡片消失。</p><p>格式为数组，每项包含 text（字符串）、可选 category 和 sources 字段。</p><button id="importButton" class="plain local-import" type="button">导入本地 JSON</button><input id="localImport" type="file" accept=".json,application/json" hidden><p id="importStatus" role="status"></p></section>
+</main>
+<nav class="bottom" aria-label="阅读导航"><a data-view="read" href="#read">随读</a><a data-view="archive" href="#archive">目录</a><a data-view="favorites" href="#favorites">收藏</a><a data-view="about" href="#about">小册 / EPUB</a></nav>
+<div id="toast" role="status"></div>
+</body></html>

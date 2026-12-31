@@ -1,0 +1,3855 @@
+{
+  "sources": [
+    {
+      "name": "hfl/ruozhiba_gpt4",
+      "url": "https://huggingface.co/datasets/hfl/ruozhiba_gpt4",
+      "references": 2273
+    },
+    {
+      "name": "FunnySaltyFish/Better-Ruozhiba",
+      "url": "https://github.com/FunnySaltyFish/Better-Ruozhiba",
+      "references": 1440
+    },
+    {
+      "name": "hzwer/LLM-Ruozhiba-QA",
+      "url": "https://github.com/hzwer/LLM-Ruozhiba-QA",
+      "references": 1431
+    },
+    {
+      "name": "kirp/ruozhiba-raw",
+      "url": "https://huggingface.co/datasets/kirp/ruozhiba-raw",
+      "references": 699
+    },
+    {
+      "name": "2021 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/7708339765",
+      "references": 37
+    },
+    {
+      "name": "2023 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/8807455743",
+      "references": 19
+    },
+    {
+      "name": "2022 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/8202002333",
+      "references": 8
+    },
+    {
+      "name": "dataxiv/data-ruozhiba",
+      "url": "https://github.com/dataxiv/data-ruozhiba",
+      "references": 8
+    },
+    {
+      "name": "2018 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/5987062088",
+      "references": 7
+    },
+    {
+      "name": "2019 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/6394421381",
+      "references": 6
+    },
+    {
+      "name": "2020 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/7339397421",
+      "references": 5
+    },
+    {
+      "name": "2024 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/9354404050",
+      "references": 2
+    },
+    {
+      "name": "2025 年度佳帖（索引匹配）",
+      "url": "https://tieba.baidu.com/p/10354221105",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7196785670",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6925742658",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2304472742",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/393742756",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7336628366",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2045417848",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7386648300",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/284817557",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6909841096",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4728759743",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7535399850",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7488199468",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7155279546",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7312582589",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7343409862",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7463406321",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/1230090486",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/5212725096",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/706294237",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2238141319",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2188244894",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3075574319",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7250296297",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/1791873238",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3442103900",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7783611553",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6182851138",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2935451911",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7408663326",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7132714926",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3861260190",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/5948342282",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7516411390",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/775180622",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2310290527",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2509088632",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2906198621",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2539303556",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7340929932",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/1856006163",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3424793327",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3105165808",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/546871469",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2408311758",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3572186750",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2306163660",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2458980958",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4638418417",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/651661984",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3732166741",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6196081741",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3134776092",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7500756638",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2546699319",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7348534704",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2355662915",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2193004661",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/5229935997",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2197015063",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7189510333",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2045009877",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/1355387276",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7524647355",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/248925836",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2034678851",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2824397225",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6665000377",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7437964661",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3218351496",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3498299975",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7424783108",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2572389767",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3424363082",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3211995070",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7319100323",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3592714157",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4423223474",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3380516039",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3228709413",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2339778088",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4795343366",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7480859916",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2281032470",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3224481053",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3087391916",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7483793368",
+      "references": 2
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7440449965",
+      "references": 2
+    },
+    {
+      "name": "Leymore/ruozhiba",
+      "url": "https://github.com/Leymore/ruozhiba",
+      "references": 1
+    },
+    {
+      "name": "LooksJuicy/ruozhiba",
+      "url": "https://huggingface.co/datasets/LooksJuicy/ruozhiba",
+      "references": 1
+    },
+    {
+      "name": "hugfaceguy0001/retarded_bar",
+      "url": "https://huggingface.co/datasets/hugfaceguy0001/retarded_bar",
+      "references": 1
+    },
+    {
+      "name": "m-a-p/COIG-CQIA",
+      "url": "https://huggingface.co/datasets/m-a-p/COIG-CQIA",
+      "references": 1
+    },
+    {
+      "name": "腾讯文档",
+      "url": "https://docs.qq.com/sheet/DUlZ6aURhamdwb1RO",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8067681884",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8166805793",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8287212123",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8096758868",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7708416664",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8118872077",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8095371647",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8284116457",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7745338919",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7696311720",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7957785906",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8205502399",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7719671454",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8131594995",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3587375434",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7941976320",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7701253105",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7988827685",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7859765284",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8120095936",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7869547334",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7573627431",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8022065015",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7998920798",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8328899838",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7711507383",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7701584591",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7594687964",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8144987986",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7963224329",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4062297034",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7557098930",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7818093836",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7732086276",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8244283241",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7626896783",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8123512319",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8260586320",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7816581930",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7967449963",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8236161398",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7879066415",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7517320836",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8361262267",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7701380684",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7725746063",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2681625696",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8246140991",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8023503902",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8090180053",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8129634483",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8105490167",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8118822140",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8064848422",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7780360539",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7802092523",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8275264326",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7767552728",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3578796150",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8136564179",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7722608767",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8221635067",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7711443145",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7951730279",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8169243166",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7495518159",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7537730319",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3994864654",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8138871476",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8152085907",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7610952128",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7572299725",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7734410201",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7866275942",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7835172195",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8155109168",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7344495989",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7826471771",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7841748711",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8104564757",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7505424849",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8294712532",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4308324264",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8188053847",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7826156971",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7709521600",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8218037777",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/5752996159",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6530943811",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8357783740",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7466626399",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7336892614",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7592222960",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8169122082",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8123397073",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8280379107",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8285485725",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7333782196",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7798960728",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7816425821",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8273692860",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7752452662",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7340586401",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7995606058",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7638881879",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3811894599",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8043012041",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7466842891",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8108001596",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7892623374",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7832354296",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7535927486",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8207540653",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8203522141",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7441987631",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2667606665",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4000993168",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3612203554",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7489217878",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7175351639",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7703449680",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7527191622",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3570741347",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3922468325",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7457960947",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8339228710",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7741228077",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8139596049",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7845159438",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7881464242",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7620948260",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7519039933",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7494450241",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7336526804",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7342947204",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8125665105",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2326023251",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7869491642",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4715798366",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8240270736",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7423667334",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8092312310",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3344470884",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8268405770",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3251222340",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7729562978",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3593324290",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8007810778",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8118119277",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7719707927",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7993046531",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7829569039",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7936853358",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8230547066",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8176224492",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7747887514",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7884769955",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7578722867",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7516652700",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8151040606",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7857615429",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8147239846",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7762834496",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8364007740",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7672830394",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8270520480",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7908409155",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3193481218",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8161573572",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2255666973",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7608441872",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7834250140",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7718887940",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8156500065",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7891643980",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3573551733",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7575009127",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8150847579",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8286375727",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3171990187",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7856009873",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7720527136",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7812278652",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8152264431",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3563293990",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7966966434",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7538776854",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7709721125",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7833911553",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8378420530",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2454800690",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7947054881",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7431780024",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8056788332",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2788372302",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8327125127",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7445590033",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3235600557",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3117467557",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2316303140",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8170837113",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7585079306",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2107258031",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7809470401",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8005359738",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7964259677",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7240354818",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8176200131",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8440024233",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7905658816",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7749756710",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7331624254",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8151607314",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8275662177",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7609241025",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8533078768",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8158983997",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7438761806",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8160710416",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8429011217",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8392347011",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8684363810",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8290577509",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7313920410",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8356579208",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8562023941",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2841608113",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8417708123",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8590294949",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7827075505",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8472193913",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8459281082",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8595323040",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8046342503",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7710961247",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8536505870",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7223204854",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3275735286",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8677164512",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7797341182",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7487469050",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7739617236",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2804461032",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8573109911",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8431590055",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8236130889",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3125427089",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8113096777",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8455144769",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8456711515",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8361431325",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7951574123",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3178166640",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8665569851",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4340478811",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8285509677",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7945895032",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7734601464",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8625256296",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7948264044",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8671613549",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8500809293",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8343780655",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8363091875",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8462700907",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8451932536",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8142106742",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8568081273",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3146533402",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8681336680",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7333542149",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8665830902",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3134668842",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8480206100",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7546905453",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8588637542",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8220908870",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7785582834",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8075177595",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8517264859",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8451060560",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2340064392",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8148953164",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8299734486",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4124067952",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8622243647",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8655383885",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3327709005",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8647393309",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8480207409",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8439029958",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8462336734",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8174923976",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8381151478",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8394049044",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8395343286",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8645454166",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7915630655",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4031592389",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4720306773",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8473441699",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8316487543",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8462239623",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8305983513",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8701321696",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8512191191",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4329276785",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8124874484",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7740477362",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8356316096",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8179872553",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8520797582",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8329932766",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3302496623",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8412149426",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3571550148",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8406771662",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8680708645",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7493648428",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8530559288",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8527555756",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7795980083",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3300951899",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8491327395",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8428713775",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8681447797",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2512644553",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8510791786",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8527350343",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7870488068",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2546652309",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7302863582",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8327773832",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/293195500",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8013469890",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7321194062",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8396529145",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4157849911",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8520050757",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8461268568",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2475511810",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2844126269",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8427551371",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8436356088",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7951617082",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2817460715",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8634277456",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8449010190",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8532056631",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7547587073",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3177258082",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8477821277",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8522149089",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7659166161",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8487297479",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8527234002",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6830486741",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8631156788",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2818179305",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2885547868",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7843937751",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8430979725",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7999799932",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8616846469",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8487924045",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7893955433",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2310108069",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7950881007",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7713529175",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8307946334",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8665827500",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7538995924",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8692975104",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8595397111",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8451427131",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8453886522",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7681323254",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7716420423",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7413699104",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8621109437",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2285586779",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4662871582",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8218995188",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3949917693",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8646508592",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8593211180",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8313332035",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8108845850",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8507193220",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8705845864",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8419589338",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3573175986",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8107495767",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7975616928",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7626958381",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2328715085",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3250035035",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3255276419",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7317992224",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3656301909",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8706479514",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8522948278",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8524534688",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3772650596",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8583989391",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8595879519",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8677575895",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2355656197",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2304671600",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8517175824",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2573376954",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7888438681",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2578449615",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2323234508",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8504239502",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8411870652",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8145273597",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4032259622",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8357655943",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8678277065",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8627800401",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8503560183",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8676000510",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3602166593",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8471226064",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8576337891",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8512290899",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3247667242",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3576948476",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8377179339",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8453558741",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2558255120",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8515509471",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8459865147",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8511102242",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8238196185",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8504970249",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8442495777",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3147874159",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8485134970",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7571599485",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3770352867",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7607835756",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8336269033",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7550075121",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8495047158",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7566396274",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8348052933",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8600991687",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8595280108",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4139521845",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8579158321",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8391078732",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8507977612",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8543947017",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8358625117",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8435120857",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8054046425",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8446016090",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8349262548",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8708710273",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3246549893",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8443323929",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7619791866",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3799843447",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8211193342",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2640129958",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8654079683",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8631404956",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7628663495",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3232603482",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7626767462",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8552946368",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8545481817",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2559523527",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8432193490",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8506152618",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3287512144",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8533112100",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8250945505",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3558752995",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8473465653",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3180842490",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8375748449",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8576487014",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8454115537",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7908449123",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8707305272",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8464173447",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8503198890",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7322610422",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8556932678",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8543229597",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8518613207",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3101976423",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8528767411",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2090680626",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8464227379",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2611298111",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8690132078",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8078866280",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8019538651",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8479078728",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8349957434",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7770730192",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7824174056",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8385367648",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3207240897",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2333278291",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2757599716",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8411668573",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7894719170",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8622149232",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8518516065",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7611864729",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2287072552",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8493264161",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8219773781",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8092386791",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3954191052",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8651380742",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8627768786",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/4147004041",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8641028467",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7684790347",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2751255306",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8592616762",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8461343034",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8188857277",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7509451647",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3609780757",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7827209414",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7558382396",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7835192332",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7570533376",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3353040617",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8646234652",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8022437860",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3159177541",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8689713656",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3570715336",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2750523258",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3249424382",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7491661137",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8517554946",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8522131283",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8517610312",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8460052158",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8431118868",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7911801723",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3567500583",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7460211522",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3331280464",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8699022748",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8603455852",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8497485063",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8596933539",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7433729481",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8499503981",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8001631014",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8436127851",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7611589069",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/6171589140",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2358647788",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8473250930",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7406592592",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3288388172",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8460959260",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8483313059",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8149078786",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8286405320",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8429438459",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8473878336",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7725662783",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8280471200",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7580994677",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3936332090",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8530133936",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8446013336",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8120582139",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7552852208",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7647335276",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7611320654",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8633274104",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8415773329",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2722337951",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3142768150",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8454261690",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8405019812",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7907704001",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8560789237",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8325751392",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3265200966",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8457001959",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3393336714",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8562729191",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8517675661",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8524010951",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8355643581",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/7624999630",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/2562207451",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8524696855",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3436747187",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3570920234",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/3337088788",
+      "references": 1
+    },
+    {
+      "name": "贴吧·原帖（历史档案）",
+      "url": "https://tieba.baidu.com/p/8106243687",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/3597815873",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/704159745",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7394908819",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6141866709",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7454894532",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6159730733",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6913846983",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1509626733",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7318409786",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/4174214384",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7075614969",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1705598286",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7186222118",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6619581013",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/240349660",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1215365106",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/2912411365",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/850884889",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/644350290",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6182961642",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/5609500487",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/5249085783",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6968365435",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7322022278",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/3167071369",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6652705451",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1188921083",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6131363923",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6198190507",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6090853598",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1621508715",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/474242921",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/4785354206",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/2714712374",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7235520364",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/2014257514",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1560840451",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1279110641",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7316735496",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/7208841423",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1591101830",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/240348842",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1191962845",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/733669090",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/774735703",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/3488610761",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/739609583",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6813884685",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1430285174",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/4785303859",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1245839511",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1173519826",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6423969058",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/1888384920",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/6472656084",
+      "references": 1
+    },
+    {
+      "name": "贴吧·吧主推荐原帖（档案匹配）",
+      "url": "https://tieba.baidu.com/p/3872990900",
+      "references": 1
+    },
+    {
+      "name": "贴吧·周年盘点",
+      "url": "https://tieba.baidu.com/p/10130417881",
+      "references": 1
+    }
+  ],
+  "notices": [
+    {
+      "name": "licenses/Better-Ruozhiba-Apache-2.0.txt",
+      "text": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      \"License\" shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document.\n\n      \"Licensor\" shall mean the copyright owner or entity authorized by\n      the copyright owner that is granting the License.\n\n      \"Legal Entity\" shall mean the union of the acting entity and all\n      other entities that control, are controlled by, or are under common\n      control with that entity. For the purposes of this definition,\n      \"control\" means (i) the power, direct or indirect, to cause the\n      direction or management of such entity, whether by contract or\n      otherwise, or (ii) ownership of fifty percent (50%) or more of the\n      outstanding shares, or (iii) beneficial ownership of such entity.\n\n      \"You\" (or \"Your\") shall mean an individual or Legal Entity\n      exercising permissions granted by this License.\n\n      \"Source\" form shall mean the preferred form for making modifications,\n      including but not limited to software source code, documentation\n      source, and configuration files.\n\n      \"Object\" form shall mean any form resulting from mechanical\n      transformation or translation of a Source form, including but\n      not limited to compiled object code, generated documentation,\n      and conversions to other media types.\n\n      \"Work\" shall mean the work of authorship, whether in Source or\n      Object form, made available under the License, as indicated by a\n      copyright notice that is included in or attached to the work\n      (an example is provided in the Appendix below).\n\n      \"Derivative Works\" shall mean any work, whether in Source or Object\n      form, that is based on (or derived from) the Work and for which the\n      editorial revisions, annotations, elaborations, or other modifications\n      represent, as a whole, an original work of authorship. For the purposes\n      of this License, Derivative Works shall not include works that remain\n      separable from, or merely link (or bind by name) to the interfaces of,\n      the Work and Derivative Works thereof.\n\n      \"Contribution\" shall mean any work of authorship, including\n      the original version of the Work and any modifications or additions\n      to that Work or Derivative Works thereof, that is intentionally\n      submitted to Licensor for inclusion in the Work by the copyright owner\n      or by an individual or Legal Entity authorized to submit on behalf of\n      the copyright owner. For the purposes of this definition, \"submitted\"\n      means any form of electronic, verbal, or written communication sent\n      to the Licensor or its representatives, including but not limited to\n      communication on electronic mailing lists, source code control systems,\n      and issue tracking systems that are managed by, or on behalf of, the\n      Licensor for the purpose of discussing and improving the Work, but\n      excluding communication that is conspicuously marked or otherwise\n      designated in writing by the copyright owner as \"Not a Contribution.\"\n\n      \"Contributor\" shall mean Licensor and any individual or Legal Entity\n      on behalf of whom a Contribution has been received by Licensor and\n      subsequently incorporated within the Work.\n\n   2. Grant of Copyright License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      copyright license to reproduce, prepare Derivative Works of,\n      publicly display, publicly perform, sublicense, and distribute the\n      Work and such Derivative Works in Source or Object form.\n\n   3. Grant of Patent License. Subject to the terms and conditions of\n      this License, each Contributor hereby grants to You a perpetual,\n      worldwide, non-exclusive, no-charge, royalty-free, irrevocable\n      (except as stated in this section) patent license to make, have made,\n      use, offer to sell, sell, import, and otherwise transfer the Work,\n      where such license applies only to those patent claims licensable\n      by such Contributor that are necessarily infringed by their\n      Contribution(s) alone or by combination of their Contribution(s)\n      with the Work to which such Contribution(s) was submitted. If You\n      institute patent litigation against any entity (including a\n      cross-claim or counterclaim in a lawsuit) alleging that the Work\n      or a Contribution incorporated within the Work constitutes direct\n      or contributory patent infringement, then any patent licenses\n      granted to You under this License for that Work shall terminate\n      as of the date such litigation is filed.\n\n   4. Redistribution. You may reproduce and distribute copies of the\n      Work or Derivative Works thereof in any medium, with or without\n      modifications, and in Source or Object form, provided that You\n      meet the following conditions:\n\n      (a) You must give any other recipients of the Work or\n          Derivative Works a copy of this License; and\n\n      (b) You must cause any modified files to carry prominent notices\n          stating that You changed the files; and\n\n      (c) You must retain, in the Source form of any Derivative Works\n          that You distribute, all copyright, patent, trademark, and\n          attribution notices from the Source form of the Work,\n          excluding those notices that do not pertain to any part of\n          the Derivative Works; and\n\n      (d) If the Work includes a \"NOTICE\" text file as part of its\n          distribution, then any Derivative Works that You distribute must\n          include a readable copy of the attribution notices contained\n          within such NOTICE file, excluding those notices that do not\n          pertain to any part of the Derivative Works, in at least one\n          of the following places: within a NOTICE text file distributed\n          as part of the Derivative Works; within the Source form or\n          documentation, if provided along with the Derivative Works; or,\n          within a display generated by the Derivative Works, if and\n          wherever such third-party notices normally appear. The contents\n          of the NOTICE file are for informational purposes only and\n          do not modify the License. You may add Your own attribution\n          notices within Derivative Works that You distribute, alongside\n          or as an addendum to the NOTICE text from the Work, provided\n          that such additional attribution notices cannot be construed\n          as modifying the License.\n\n      You may add Your own copyright statement to Your modifications and\n      may provide additional or different license terms and conditions\n      for use, reproduction, or distribution of Your modifications, or\n      for any such Derivative Works as a whole, provided Your use,\n      reproduction, and distribution of the Work otherwise complies with\n      the conditions stated in this License.\n\n   5. Submission of Contributions. Unless You explicitly state otherwise,\n      any Contribution intentionally submitted for inclusion in the Work\n      by You to the Licensor shall be under the terms and conditions of\n      this License, without any additional terms or conditions.\n      Notwithstanding the above, nothing herein shall supersede or modify\n      the terms of any separate license agreement you may have executed\n      with Licensor regarding such Contributions.\n\n   6. Trademarks. This License does not grant permission to use the trade\n      names, trademarks, service marks, or product names of the Licensor,\n      except as required for reasonable and customary use in describing the\n      origin of the Work and reproducing the content of the NOTICE file.\n\n   7. Disclaimer of Warranty. Unless required by applicable law or\n      agreed to in writing, Licensor provides the Work (and each\n      Contributor provides its Contributions) on an \"AS IS\" BASIS,\n      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or\n      implied, including, without limitation, any warranties or conditions\n      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A\n      PARTICULAR PURPOSE. You are solely responsible for determining the\n      appropriateness of using or redistributing the Work and assume any\n      risks associated with Your exercise of permissions under this License.\n\n   8. Limitation of Liability. In no event and under no legal theory,\n      whether in tort (including negligence), contract, or otherwise,\n      unless required by applicable law (such as deliberate and grossly\n      negligent acts) or agreed to in writing, shall any Contributor be\n      liable to You for damages, including any direct, indirect, special,\n      incidental, or consequential damages of any character arising as a\n      result of this License or out of the use or inability to use the\n      Work (including but not limited to damages for loss of goodwill,\n      work stoppage, computer failure or malfunction, or any and all\n      other commercial damages or losses), even if such Contributor\n      has been advised of the possibility of such damages.\n\n   9. Accepting Warranty or Additional Liability. While redistributing\n      the Work or Derivative Works thereof, You may choose to offer,\n      and charge a fee for, acceptance of support, warranty, indemnity,\n      or other liability obligations and/or rights consistent with this\n      License. However, in accepting such obligations, You may act only\n      on Your own behalf and on Your sole responsibility, not on behalf\n      of any other Contributor, and only if You agree to indemnify,\n      defend, and hold each Contributor harmless for any liability\n      incurred by, or claims asserted against, such Contributor by reason\n      of your accepting any such warranty or additional liability.\n\n   END OF TERMS AND CONDITIONS\n\n   APPENDIX: How to apply the Apache License to your work.\n\n      To apply the Apache License to your work, attach the following\n      boilerplate notice, with the fields enclosed by brackets \"[]\"\n      replaced with your own identifying information. (Don't include\n      the brackets!)  The text should be enclosed in the appropriate\n      comment syntax for the file format. We also recommend that a\n      file or class name and description of purpose be included on the\n      same \"printed page\" as the copyright notice for easier\n      identification within third-party archives.\n\n   Copyright [yyyy] [name of copyright owner]\n\n   Licensed under the Apache License, Version 2.0 (the \"License\");\n   you may not use this file except in compliance with the License.\n   You may obtain a copy of the License at\n\n       http://www.apache.org/licenses/LICENSE-2.0\n\n   Unless required by applicable law or agreed to in writing, software\n   distributed under the License is distributed on an \"AS IS\" BASIS,\n   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n   See the License for the specific language governing permissions and\n   limitations under the License.\n"
+    },
+    {
+      "name": "licenses/LLM-Ruozhiba-QA-MIT.txt",
+      "text": "MIT License\n\nCopyright (c) 2024 LLM_RuoZhiBa Contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+    }
+  ],
+  "provenance": "# 语料来源、清洗口径与权利说明\n\n截至 2026-12-31 的第一版。**2,794 条收录语录，16 张来源索引卡，共 2,810 张阅读卡。** 并非完整贴吧档案，也不保证每条均为吧主选出的经典；精选题库与高互动标题分属不同口径。\n\n## 文本收录：四个明确列出开源许可的整理项目\n\n| 来源 | 本次投入条数 | 许可（来源声明） | 选择方式 |\n| --- | ---: | --- | --- |\n| [Better-Ruozhiba](https://github.com/FunnySaltyFish/Better-Ruozhiba/tree/1a9e0d35bc95b32fd432563f3c62a44f486de3a4) | 1,475 | Apache-2.0 | 只取 instruction，未转载 AI 回答 |\n| [LLM-Ruozhiba-QA](https://github.com/hzwer/LLM-Ruozhiba-QA/tree/928fd2220f115a250a9bf91330568d7c6d6ba23f) | 1,465 | MIT | 只取 question，未转载回答或评论 |\n| [HFL ruozhiba_gpt4](https://huggingface.co/datasets/hfl/ruozhiba_gpt4/tree/c581c5753c397f960b145933a6c8998bc50c61a9) | 2,285 | Apache-2.0 | 原始 2,449 问，预清洗及去重后取一版问题 |\n| [kirp ruozhiba-raw](https://huggingface.co/datasets/kirp/ruozhiba-raw/tree/a6853a92d89e1ef2f042973825b85e450e042721) | 700 | Apache-2.0 | 原始 92,509 行；高回复量、短句与主题筛选，只取标题及原帖链接，不收录账号、帖子正文或回答 |\n\n来源已注明；多套数据有共同上游，如 Better-Ruozhiba 基于 [LooksJuicy/ruozhiba](https://huggingface.co/datasets/LooksJuicy/ruozhiba)，LLM-Ruozhiba-QA 与其大量重叠。因此不能将各来源的记录数相加当作独立作品数。\n\n## 年度佳帖与其他参考：索引及交叉核对，不整库搬运\n\n- [Leymore/ruozhiba](https://github.com/Leymore/ruozhiba/tree/0c801f85a4506dcfdb9afced4ceaa5ab2757987d)：核对 2,597 条吧主推荐标题；记录与已收录文本一致时补上原帖链接。不整库转载。\n- [dataxiv/data-ruozhiba](https://github.com/dataxiv/data-ruozhiba/tree/e8b662df69274f984d06d05063da57b1e94c4fa4)：核对 2018–2025 的九份年度归档（2021 上、下分开，共 2,820 个非空记录），核对文字一致的条目并补上相应年度盘点链接。没有明确许可的未匹配文本只在来源索引中指向合集。\n- [2025 周年百条盘点](https://tieba.baidu.com/p/10130417881)、[腾讯文档·弱智吧集锦](https://docs.qq.com/sheet/DUlZ6aURhamdwb1RO)、[COIG-CQIA 的弱智吧子集](https://huggingface.co/datasets/m-a-p/COIG-CQIA/tree/main/ruozhiba)、[双关语分析数据](https://huggingface.co/datasets/hugfaceguy0001/retarded_bar) 等另以链接索引提供，未批量复制其全文。部分历史帖子可能被删除或要求登录。\n\n## 合并去重\n\n先对 5,925 条候选执行 NFKC Unicode 规范化、空白整理、基础内容筛选，移除明显不适合公开随机展示的候选行。按忽略标点和大小写的文字键合并完全重复（3,033 行），再对较长文本用字符三元组候选及 0.94 字符序列相似度保守合并近似异文（14 行）；所有合并均保留来源，异文标注为近似。共剔除 84 行（80 行基本筛选、4 行原数据标记），得到 2,794 条。进一步通过历史档案交叉匹配，143 条匹配推荐帖、78 条匹配年度盘点、693 条匹配高互动档案原帖；这些集合可能重叠。计数细节见 [data/stats.json](data/stats.json)，可重建逻辑见 [scripts/build_catalog.py](scripts/build_catalog.py)。这是自动清洗，不承诺逐条人工审核、语义完全去重或对所有原始发帖者完成核实。\n\n## 权利和使用边界\n\n本项目以开放许可整理数据为基础；Apache-2.0 与 MIT 许可原文及署名见 [licenses/](licenses/)，也随 EPUB 一起提供。Apache-2.0 亦为 HFL 与 kirp 数据卡所声明的许可，适用同一份许可文本。各数据项目的贡献者和贴吧发帖者不是本书作者；数据集许可证本身不能证明所有原始帖子的单独权利均已取得。保留源数据许可、引用来源、原帖链接与可能的异文标记，不主张对原作者文字享有独占版权。\n\n若原作者对具体条目的署名或转载有疑问，欢迎在本仓库 Issues 提供来源链接或条目编号以便及时更正或下架。内容属于网络冷幽默，不代表项目作者的事实判断或现实行为建议；不上传帖子原始账号、回复或个人信息。本站与百度贴吧无官方关联。个人有权使用的其他资料可在网页本地导入，内容不会上传或加入公共电子书。\n\n"
+}

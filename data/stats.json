@@ -1,0 +1,51 @@
+{
+  "candidate_rows": {
+    "Better-Ruozhiba": 1475,
+    "LLM-Ruozhiba-QA": 1465,
+    "HFL ruozhiba_gpt4": 2285,
+    "kirp ruozhiba-raw (high engagement titles)": 700
+  },
+  "filtered_or_merged": {
+    "editorial_filter": 80,
+    "exact_duplicates": 3033,
+    "source_flag": 4,
+    "near_duplicates": 14
+  },
+  "retained_with_dataset_provenance": {
+    "kirp ruozhiba-raw (high engagement titles)": 698,
+    "LLM-Ruozhiba-QA": 1430,
+    "HFL ruozhiba_gpt4": 2272,
+    "Better-Ruozhiba": 1440
+  },
+  "quoted_entries": 2794,
+  "reference_entries": 16,
+  "matched_archive": {
+    "有互动数据的原帖": 693,
+    "推荐帖": 143,
+    "年度佳帖": 78
+  },
+  "annual_archive_rows": {
+    "2018": 141,
+    "2019": 328,
+    "2020": 360,
+    "2021上": 286,
+    "2021下": 303,
+    "2022": 353,
+    "2023": 323,
+    "2024": 363,
+    "2025": 363
+  },
+  "archive_recommended_titles": 2597,
+  "categories": {
+    "一本正经": 1795,
+    "人间日常": 172,
+    "语言游戏": 53,
+    "金钱与生活": 181,
+    "自然与科学": 237,
+    "动物与自然": 236,
+    "数字与逻辑": 84,
+    "历史与想象": 36,
+    "年度佳帖": 8,
+    "来源索引": 8
+  }
+}
